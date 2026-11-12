@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CalcRent – Rent a calculator at the exam gate</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">Calc<b>Rent</b></a>
+<nav id="nav" aria-label="Sections">
+<a href="#about">About</a><a href="#calculators">Calculators</a><a href="#budget">Budget</a><a href="#profit">Profit</a><a href="#risk">Risk</a>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>CalcRent</h1>
+<p class="sub">Rent a genuine, exam-compliant calculator from our kiosk outside the exam centre. The right calculator, at the exam gate.</p>
+<a class="btn" href="#calculators">Rent a calculator</a><a class="btn ghost" href="#about">What we do</a>
+<div class="meta">
+<span>Made by <b>Mohit Sharma</b></span><span>Enrollment No. <b>00420688826</b></span><span><b>B.Com (Hons)</b>, 1st Sem, TIPS, GGSIPU</span>
+</div></div></div>
+
+<section id="about"><div class="wrap">
+<h2>What CalcRent does</h2>
+<p class="lead">CalcRent is a student-run micro-rental service. During exam weeks we lease scientific and financial calculators from a small kiosk just outside the examination centre, so students don’t have to buy one for a few exam days.</p>
+<div class="grid g3">
+<div class="card"><h3>Seasonal business</h3><p>Open only in exam weeks, so there is no rent or idle cost.</p></div>
+<div class="card"><h3>Access over ownership</h3><p>14 shared units serve demand that 2,000 owners would not.</p></div>
+<div class="card"><h3>Students first</h3><p>Commerce and management students, then engineering and science.</p></div>
+</div>
+<div class="stats">
+<div class="stat"><b>4 of 180</b><span>days a student-owned calculator is actually used</span></div>
+<div class="stat"><b>₹250</b><span>real cost per exam day of a ₹1,000 calculator</span></div>
+<div class="stat"><b>No phones</b><span>allowed in the hall, so apps cannot solve it</span></div>
+</div>
+<h3 class="sub-h">How a rental works</h3>
+<div class="steps" style="margin-top:0">
+<div class="step"><h3>Choose</h3><p>Pick a calculator and fill the short form.</p></div>
+<div class="step"><h3>Serve</h3><p>Show your college ID, sign the slip, pay ₹300 deposit + fee.</p></div>
+<div class="step"><h3>Use</h3><p>Every unit is reset, tagged and pouched.</p></div>
+<div class="step"><h3>Return</h3><p>Within 60 minutes after the exam. We inspect and refund the deposit.</p></div>
+</div></div></section>
+
+<section id="calculators" class="alt"><div class="wrap">
+<h2>Calculators and prices</h2>
+<p class="lead">Select a calculator to open the rental form. Fees are per day; the ₹300 deposit is refundable.</p>
+<div class="tabs" id="tabs" role="group" aria-label="Filter">
+<button class="chip" data-f="all" aria-pressed="true">All</button>
+<button class="chip" data-f="sci" aria-pressed="false">Scientific</button>
+<button class="chip" data-f="fin" aria-pressed="false">Financial</button>
+</div>
+<div class="grid g3" id="list"></div>
+<div class="tbl" style="margin-top:28px"><table>
+<tr><th>Plan</th><th>Fee</th><th>Deposit</th></tr>
+<tr><td>Daily plan</td><td>₹50</td><td>₹300</td></tr>
+<tr><td>Exam pass</td><td>₹200</td><td>₹300 (once)</td></tr>
+<tr><td>Financial model</td><td>+₹20/day</td><td>Same</td></tr>
+<tr><td>Late return</td><td>₹20/hour</td><td>Max ₹100</td></tr>
+</table></div>
+<p class="note">The model names and stock split shown here are a sample lineup of 14 units. The presentation fixes the prices, not the models. Bookings on this page are a demo: nothing is sent or stored.</p>
+</div></section>
+
+<section id="budget"><div class="wrap">
+<h2>Budget: ₹15,000 start-up capital</h2>
+<p class="lead">Half the capital goes into the productive asset: the calculators.</p>
+<div class="bars" data-max="7500">
+<div class="bar"><span>Calculators (14 units)</span><i><u data-v="7500"></u></i><em>₹7,500</em></div>
+<div class="bar"><span>Working capital</span><i><u data-v="1700"></u></i><em>₹1,700</em></div>
+<div class="bar"><span>Marketing</span><i><u data-v="1600"></u></i><em>₹1,600</em></div>
+<div class="bar"><span>Batteries, toolkit, pouches</span><i><u data-v="1550"></u></i><em>₹1,550</em></div>
+<div class="bar"><span>Counter and steel box</span><i><u data-v="1500"></u></i><em>₹1,500</em></div>
+<div class="bar"><span>Repair reserve</span><i><u data-v="800"></u></i><em>₹800</em></div>
+<div class="bar"><span>Stationery</span><i><u data-v="350"></u></i><em>₹350</em></div>
+</div>
+<div class="stats">
+<div class="stat"><b>₹8,000</b><span>personal savings</span></div>
+<div class="stat"><b>₹5,000</b><span>family loan</span></div>
+<div class="stat"><b>₹2,000</b><span>from a friend, for a profit share</span></div>
+</div></div></section>
+
+<section id="profit" class="alt"><div class="wrap">
+<h2>Profit</h2>
+<p class="lead">Annual net profit depends on how many of the 560 unit-days a year are rented. The deposit is refundable and never counted as income.</p>
+<div class="grid g2">
+<div class="card">
+<h3>Annual net profit by utilisation</h3>
+<div class="tabs" style="margin:14px 0" id="scen" role="group" aria-label="Scenario">
+<button class="chip" data-p="6784" data-l="Pessimistic (50%)" aria-pressed="false">Pessimistic</button>
+<button class="chip" data-p="11557" data-l="Base (70%)" aria-pressed="true">Base</button>
+<button class="chip" data-p="16330" data-l="Optimistic (90%)" aria-pressed="false">Optimistic</button>
+</div>
+<div class="big" id="pv">₹11,557</div><p id="pl">Base (70%)</p>
+<div class="bars" data-max="16330" style="margin-top:8px">
+<div class="bar"><span>Pessimistic</span><i><u data-v="6784"></u></i><em>₹6,784</em></div>
+<div class="bar"><span>Base</span><i><u data-v="11557"></u></i><em>₹11,557</em></div>
+<div class="bar"><span>Optimistic</span><i><u data-v="16330"></u></i><em>₹16,330</em></div>
+</div></div>
+<div class="grid" style="align-content:start">
+<div class="stat"><b>121 days</b><span>break-even, only 21.6% of capacity</span></div>
+<div class="stat"><b>14 days</b><span>for each calculator to repay its cost</span></div>
+<div class="stat"><b>77%</b><span>base-case return on ₹15,000</span></div>
+</div></div>
+<p class="note">Blended revenue is ₹46 per rental-day with ₹2 variable cost. The base case assumes 70% utilisation. These are projections based on stated assumptions, not guarantees.</p>
+</div></section>
+
+<section id="risk"><div class="wrap">
+<h2>Risk and scaling up</h2>
+<p class="lead">Theft is the biggest risk: exposure is about ₹536 per unit against a ₹300 deposit, so we add a 3% loss provision and an ₹800 repair reserve.</p>
+<div class="grid g2">
+<div class="grid">
+<div class="card risk"><h3>Theft or non-return <span class="lv">Highest</span></h3><p>ID check, ₹300 deposit, signed slip and numbered tags.</p></div>
+<div class="card risk"><h3>Device damage <span class="lv">Medium</span></h3><p>Inspection on issue and return, pouches, set damage charges.</p></div>
+<div class="card risk"><h3>Security or warden objection <span class="lv">Medium</span></h3><p>Written permission; quiet kiosk outside the entry path.</p></div>
+</div>
+<div><h3 style="margin-bottom:14px">Growth roadmap</h3>
+<div class="road">
+<div><b>Pilot</b><span>One Dwarka institute, months 0–6</span></div>
+<div><b>Cluster</b><span>All GGSIPU affiliated colleges</span></div>
+<div><b>City</b><span>DU, JNU and IIT Delhi centres, year 2</span></div>
+<div><b>Platform</b><span>Lab coats, drafters and kits, year 3</span></div>
+</div></div></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<h2>CalcRent</h2>
+<p>The right calculator, at the exam gate. Questions and feedback are welcome.</p>
+<p style="margin:0">Mohit Sharma · 00420688826 · B.Com (Hons), TIPS, GGSIPU</p>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="dt">
+<div id="formView">
+<div class="dh"><div><h2 id="dt" style="font-size:1.3rem;margin:0">Rent</h2><div id="ds" style="color:var(--mute);font-size:.9rem"></div></div><button class="x" type="button" id="cl" aria-label="Close">×</button></div>
+<form id="f" novalidate>
+<div class="row"><label>Full name<input id="n" required autocomplete="name"></label><label>Enrollment no.<input id="e" required inputmode="numeric"></label></div>
+<div class="row"><label>Mobile number<input id="m" required inputmode="numeric" maxlength="10" autocomplete="tel"></label><label>College<input id="c" required placeholder="e.g. TIPS"></label></div>
+<div class="row"><label>Plan<select id="pl2"><option value="d">Daily plan (₹50/day)</option><option value="x">Exam pass (₹200)</option></select></label><label id="dl">Number of days<input id="dy" type="number" min="1" max="7" value="1"></label></div>
+<label>Exam date<input id="dt2" type="date" required></label>
+<div class="sum" aria-live="polite" id="sum"></div>
+<div class="err" id="er" role="alert"></div>
+<button class="btn" type="submit">Confirm rental</button>
+</form></div>
+<div class="done" id="doneView" hidden>
+<div class="ok">✓</div><h2 style="font-size:1.4rem">Rental reserved</h2>
+<p id="dm" style="color:var(--mute)"></p>
+<div class="sum" id="ds2" style="text-align:left"></div>
+<p class="note">Show your college ID and pay at the kiosk. Return within 60 minutes after the exam.</p>
+<button class="btn" type="button" id="dc">Done</button></div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
