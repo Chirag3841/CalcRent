@@ -47,7 +47,7 @@ function openForm(i){
  cur=i;$('f').reset();$('er').textContent='';
  $('formView').hidden=false;$('doneView').hidden=true;
  $('dt').textContent='Rent '+i.n;$('ds').textContent=INR(rate(i))+' per day · '+stock[i.id]+' in stock';
- var t=new Date();$('dt2').min=t.toISOString().slice(0,10);
+ var t=new Date();$('dt2').min=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
  calc();dlg.showModal();
 }
 ['pl2','dy'].forEach(function(id){$(id).addEventListener('input',function(){calc();});});
