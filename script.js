@@ -34,11 +34,34 @@ render();
 var dlg=document.getElementById('dlg'),cur=null;
 var $=function(id){return document.getElementById(id);};
 function calc(){
- var d=Math.max(1,Math.min(7,parseInt($('dy').value)||1)),x=$('pl2').value==='x';
+ if(!cur) return;
+ var er=$('er'), btn=$('f').querySelector('button[type="submit"]');
+ var dVal=parseInt($('dy').value);
+ var qInput=$('qty');
+ var q=qInput?parseInt(qInput.value)||1:1;
+ var dt2=$('dt2');
+
+ if(isNaN(dVal) || dVal<1 || isNaN(q) || q<1 || (stock[cur.id]!==undefined && q>stock[cur.id])){
+  er.textContent='Please check days, quantity, or available stock.';
+  if(btn) btn.disabled=true;
+  return;
+ }
+ if(dt2 && dt2.value){
+  var today=new Date();today.setHours(0,0,0,0);
+  if(new Date(dt2.value)<today){
+    er.textContent='End date cannot be earlier than start date.';
+    if(btn) btn.disabled=true;
+    return;
+  }
+ }
+ er.textContent='';
+ if(btn) btn.disabled=false;
+
+ var d=Math.max(1,Math.min(7,dVal)),x=$('pl2').value==='x';
  var base=x?PASS:DAY*d,add=cur.t==='fin'?FIN*d:0,fee=base+add;
  $('dl').firstChild.textContent=x?'Days needed (financial add-on)':'Number of days';
- $('sum').innerHTML='<div><span>'+(x?'Exam pass':'Daily plan × '+d)+'</span><span>'+INR(base)+'</span></div>'+
-  (add?'<div><span>Financial model +₹20 × '+d+'</span><span>'+INR(add)+'</span></div>':'')+
+ $('sum').innerHTML='<div><span>'+(x?'Exam pass':'Daily plan \u00d7 '+d)+'</span><span>'+INR(base)+'</span></div>'+
+  (add?'<div><span>Financial model +\u20b920 \u00d7 '+d+'</span><span>'+INR(add)+'</span></div>':'')+
   '<div><span>Refundable deposit</span><span>'+INR(DEP)+'</span></div>'+
   '<div class="t"><span>Pay at kiosk</span><span>'+INR(fee+DEP)+'</span></div>';
  return {d:d,fee:fee,x:x};
