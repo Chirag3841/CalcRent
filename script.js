@@ -81,6 +81,6 @@ document.querySelectorAll('#scen .chip').forEach(function(b){b.onclick=function(
 
 /* nav highlight */
 var links=[].slice.call(document.querySelectorAll('#nav a')),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
-function spy(){var y=window.scrollY+120,c=-1;secs.forEach(function(s,i){if(s.offsetTop<=y)c=i;});links.forEach(function(a,i){a.classList.toggle('on',i===c);});}
+function spy(){var y=window.scrollY+120,c=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)c=i;});links.forEach(function(a,i){a.classList.toggle('on',i===c);});}
 window.addEventListener('scroll',spy,{passive:true});spy();
 })();
